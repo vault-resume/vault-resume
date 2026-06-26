@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.env.official.local
+
+# Commercial plugin (installed on official builds only)
+node_modules/@resume-forge/commercial
+.tmp-commercial-*
+
+# EdgeOne functions synced from commercial package
+functions/

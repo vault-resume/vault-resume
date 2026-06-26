@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/commercial/*": ["./node_modules/@resume-forge/commercial/src/*"]
+    }
+  }
+}
