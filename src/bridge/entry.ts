@@ -6,8 +6,8 @@ import { injectHooks } from "@/core/base-hooks";
 import "@/index.css";
 
 /**
- * Bridge layer — single entry that dispatches by deploy mode.
- * Local mode: core only, commercial code tree-shaken via dynamic import.
+ * Bridge layer — extension point for commercial plugin (injected by vault-resume-commercial).
+ * Selfhosted builds use commercial-stub (no-op).
  */
 export async function bootstrapApp(): Promise<void> {
   const rootEl = document.getElementById("root");

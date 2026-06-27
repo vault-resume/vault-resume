@@ -1,7 +1,7 @@
 /** PGlite schema version — bump when migrations change */
 export const SCHEMA_VERSION = 1;
 
-export const RESUME_DB_ID = "idb://resume-forge-db";
+export const RESUME_DB_ID = "idb://vault-resume-db";
 
 export const INIT_SQL = `
 CREATE EXTENSION IF NOT EXISTS vector;

@@ -129,7 +129,7 @@ export function SettingsPage() {
           <dl className="space-y-3 text-sm">
             <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2.5">
               <dt className="text-muted-foreground">简历数据库</dt>
-              <dd className="font-mono text-xs">idb://resume-forge-db</dd>
+              <dd className="font-mono text-xs">idb://vault-resume-db</dd>
             </div>
             <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2.5">
               <dt className="text-muted-foreground">向量维度</dt>

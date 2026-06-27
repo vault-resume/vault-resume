@@ -8,17 +8,19 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
   const isOfficial = env.VITE_PUBLIC_DEPLOY_MODE === "official";
 
+  // selfhosted: commercial-stub (no-op)
+  // official: injected by vault-resume-commercial build (symlink in node_modules)
+  const commercialStub = path.resolve(__dirname, "src/commercial-stub");
   const commercialFromNode = path.resolve(
     __dirname,
-    "node_modules/@resume-forge/commercial/src",
+    "node_modules/@vault-resume/commercial/src",
   );
-  const commercialStub = path.resolve(__dirname, "src/commercial-stub");
 
   let commercialRoot = commercialStub;
   if (isOfficial) {
     if (!fs.existsSync(path.join(commercialFromNode, "plugin.ts"))) {
       throw new Error(
-        "@resume-forge/commercial not installed. Run: npm run official:install",
+        "Official build must run from vault-resume-commercial (links @vault-resume/commercial)",
       );
     }
     commercialRoot = commercialFromNode;

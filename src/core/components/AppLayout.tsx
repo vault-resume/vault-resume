@@ -5,7 +5,7 @@ import { LayoutFooterAd } from "./LayoutFooterAd";
 
 export function AppLayout() {
   const location = useLocation();
-  const appName = import.meta.env.VITE_PUBLIC_APP_NAME ?? "Resume Forge";
+  const appName = import.meta.env.VITE_PUBLIC_APP_NAME ?? "VaultResume";
   const isEditor = location.pathname.startsWith("/editor/");
   const isHome = location.pathname === "/";
 

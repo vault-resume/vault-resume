@@ -40,5 +40,5 @@ export async function resetDatabase(): Promise<void> {
     dbInstance = null;
     initPromise = null;
   }
-  indexedDB.deleteDatabase("/resume-forge-db");
+  indexedDB.deleteDatabase("/vault-resume-db");
 }
